@@ -346,3 +346,16 @@ footer span,footer small{color:#aab4bb;font-size:12px}
   *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
 }
 :focus-visible{outline:2px solid var(--red);outline-offset:3px}
+
+/* ---------- COMPARISON-SAFE PHOTO NOTICE & PARTS ---------- */
+.photo-notice{
+  margin-top:18px;margin-bottom:0;padding:13px 16px;
+  border-left:3px solid var(--red);background:#fff;color:#4e5c66;
+  font-size:12px;line-height:1.65;
+}
+.photo-notice strong{color:var(--ink)}
+.parts{padding-top:72px;padding-bottom:72px}
+.parts-actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:24px}
+.parts-actions .ghost-dark{color:var(--ink);border-color:#b9c0c3;margin-top:0}
+.parts-actions .ghost-dark:hover{background:rgba(16,24,32,.06)}
+@media(max-width:760px){.parts-actions{align-items:stretch;flex-direction:column}.parts-actions a{text-align:center}}
